@@ -4,8 +4,7 @@
 
 Last updated: December 16, 2026 · Current build: **Alpha 0.12.1** (+ unreleased work on `main`)
 
-This page is the plan from today's browser alpha to the Steam Next Fest in June 2027. Dates are targets, not promises. Each phase has a goal, the work it needs, and an exit check: we move on when the check is met.
-
+This page is the rodamp from today's browser alpha to the Steam Next Fest in June 2027. 
 ## At a glance
 
 | Phase | When | Who plays | Goal |
